@@ -3,7 +3,6 @@
 * To review the proposal and understanding the code base in depth.
 ## What work was completed during the said period?
 
-* I've completed several tasks during the community bonding period, including creating my OSGeo User Profile, adding links to my wiki pages and public repository on the accepted student’s wiki page, and thoroughly reading Google’s GSoC student guide along with OSGeo’s specific instructions.
 * Request writing access to the OSGeo wiki for editing all my project-related information.
 * Created OSGeo wiki user page and forked ZOO-project repository to GitHub.
 * Added the links to the wiki page and the public repository in the OSGeo Accepted Students' wiki page.
