@@ -19,8 +19,8 @@ No, currently I am not blocked on anything.
 
 [2][Container Setup](https://drive.google.com/file/d/1AhFgxRVGR8EMf5WumwMHcF7jcpdDFttG/view?usp=sharing)
 
-[3][https://github.com/ZOO-Project/ZOO-Project/tree/main/zoo-project/zoo-kernel](https://github.com/ZOO-Project/ZOO-Project/tree/main/zoo-project/zoo-kernel)
+[3][https://github.com/dhruvmehtaaa/ZOO-Project/tree/main/zoo-project/zoo-kernel](https://github.com/dhruvmehtaaa/ZOO-Project/tree/main/zoo-project/zoo-kernel)
 
-[4][https://github.com/ZOO-Project/ZOO-Project/blob/main/zoo-project/zoo-kernel/service.c](https://github.com/ZOO-Project/ZOO-Project/blob/main/zoo-project/zoo-kernel/service.c)
+[4][https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/service.c](https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/service.c)
 
 [5][https://drive.google.com/file/d/1XLWSIzHVTymLRBEntleIu_u8hWozITYZ/view?usp=sharing](https://drive.google.com/file/d/1XLWSIzHVTymLRBEntleIu_u8hWozITYZ/view?usp=sharing)
