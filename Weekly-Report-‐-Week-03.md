@@ -1,7 +1,7 @@
 ## What work was completed during the said period?
 
 - [x] Wrote unit tests for the ZOO-kernel[1]. 
-- [x] Wrote unit tests for the Service Loader[2][4] and the Zoo loader fpm[3][5]. 
+- [x] Wrote unit tests for the Service Loader[2][4][5] and the Zoo loader fpm[3][6][7]. 
 - [x] Reviewed the tests to reflect changes.
  
 
@@ -23,5 +23,8 @@ No, currently I am not blocked on anything.
 
 [4][https://drive.google.com/file/d/1leHd1iByIANC9TDhXYE4I7yrnOdf5mN_/view?usp=sharing](https://drive.google.com/file/d/1leHd1iByIANC9TDhXYE4I7yrnOdf5mN_/view?usp=sharing)
 
-[5][https://drive.google.com/file/d/18u03xbprkHCXXhxcWTLgQVfFi-89SRao/view?usp=sharing](https://drive.google.com/file/d/18u03xbprkHCXXhxcWTLgQVfFi-89SRao/view?usp=sharing)
+[5][https://drive.google.com/file/d/12x9gEN4BOBHjZJZFrJWdUn74hoWG03z9/view?usp=sharing](https://drive.google.com/file/d/12x9gEN4BOBHjZJZFrJWdUn74hoWG03z9/view?usp=sharing)
 
+[6][https://drive.google.com/file/d/18u03xbprkHCXXhxcWTLgQVfFi-89SRao/view?usp=sharing](https://drive.google.com/file/d/18u03xbprkHCXXhxcWTLgQVfFi-89SRao/view?usp=sharing)
+
+[7][https://drive.google.com/file/d/16x5UjhaTxSPU1_XKuRanYuhd6Eweyo4C/view?usp=sharing](https://drive.google.com/file/d/16x5UjhaTxSPU1_XKuRanYuhd6Eweyo4C/view?usp=sharing)
