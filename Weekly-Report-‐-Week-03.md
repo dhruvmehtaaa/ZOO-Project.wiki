@@ -8,6 +8,7 @@
 ## What do I plan to do the next week?
 * Continue implementing unit tests for remaining functionalities and edge cases.
 * Review and update documentation and tests to reflect any changes or new features.
+* Refactor code as necessary and commit changes made so far.
 
 ## Am I blocked on anything?
 No, currently I am not blocked on anything.
