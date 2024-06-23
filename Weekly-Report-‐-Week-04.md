@@ -6,8 +6,9 @@
  
 
 ## What do I plan to do the next week?
+* Continue refining and expanding unit tests for SSH API and ULINET.
 * Refactor code as necessary and commit changes made so far.
-* Continue implementing unit tests for remaining functionalities and edge cases.
+* Continue implementing unit tests for SQL API
 * Review and update documentation and tests to reflect any changes or new features.
 
 
