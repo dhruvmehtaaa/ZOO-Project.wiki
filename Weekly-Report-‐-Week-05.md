@@ -7,8 +7,7 @@
 
 ## What do I plan to do the next week?
 * Continue refining and expanding unit tests for SQL API.
-* Refactor code as necessary and commit changes made so far.
-* Implement unit tests for yaml service.
+* Implement unit tests for service_yaml.
 * Review and update documentation and tests to reflect any changes or new features.
 
 
@@ -20,9 +19,9 @@ No, currently I am not blocked on anything.
 
 [1][https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/ulinet.c](https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/ulinet.c)
 
-[2][https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/sshapi.c](https://github.com/dhruvmehtaaa/ZOO-Project/blob/main/zoo-project/zoo-kernel/sshapi.c)
+[2][https://github.com/ZOO-Project/ZOO-Project/blob/main/zoo-project/zoo-kernel/sqlapi.c](https://github.com/ZOO-Project/ZOO-Project/blob/main/zoo-project/zoo-kernel/sqlapi.c)
 
 [3][https://drive.google.com/file/d/1YFOKbDptqKbjM5qL2k3qD6CsVzo6_sGD/view?usp=sharing](https://drive.google.com/file/d/1YFOKbDptqKbjM5qL2k3qD6CsVzo6_sGD/view?usp=sharing)
 
-[4][https://drive.google.com/file/d/1LayUQSDnAuZEmrMVhvAUIi7EIoPxJIxx/view?usp=sharing](https://drive.google.com/file/d/1LayUQSDnAuZEmrMVhvAUIi7EIoPxJIxx/view?usp=sharing)
+[4][https://drive.google.com/file/d/1fpWNOvgdxrG6UF3hSgE1g2ELEE_5gaas/view?usp=sharing](https://drive.google.com/file/d/1fpWNOvgdxrG6UF3hSgE1g2ELEE_5gaas/view?usp=sharing)
 
