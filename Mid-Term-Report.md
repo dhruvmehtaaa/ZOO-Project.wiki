@@ -23,6 +23,40 @@ The ZOO-Project consists of four components:
 * Faster Development Cycles: Automated unit tests allow for faster iterations, enabling developers to confidently make changes without affecting existing functionalities, speeding up the development process.
 * Increased Maintainability: Unit tests validate code changes, making it easier to refactor, and optimize, and extend the software without introducing regressions, thus lowering long-term maintenance overhead.
 
+# State of the Art before GSoC:
+
+Currently, the ZOO-Project has some integration tests in place to verify the overall functionality of the system. While these tests address scenarios with interactions between multiple components (such as service chaining or data exchange between different services)unit tests provide a more granular level of testing by isolating specific functions, classes, or modules within the ZOO-Project. These tests ensure the efficacy of individual pieces of code, ensuring that they behave as expected under different conditions. 
+
+For example, unit tests could be designed to validate:
+
+*  Parsing and validation of input parameters for a specific service.
+*  Correct execution of a service's algorithm or logic.
+*  Handling edge cases or error conditions within a particular module.
+*  Ensuring functionality of utility functions or helper classes used across the project
+
+# Additions made so far:
+
+Unit Tests have been written for the following:
+
+1. Caching
+2. ZOO Service Loader
+3. ZOO Loader FPM
+4. ULINET features
+5. SSH API functionalities
+6. SQL API functionalities
+7. Get service from YAML
+
+# Additions to be made in the upcoming coding period:
+
+1. Internal Services for various scripting/programming languages.
+2. Service loader
+3. Service JSON
+4. Internal Service
+5. Service Callback/Service
+6. Server Internal
+7. Response Print/Request Parser
+8. Meta SQL
+
 # Links:
 ## Weekly Reports:
 * [https://github.com/dhruvmehtaaa/ZOO-Project/wiki/Weekly-Report-%E2%80%90-Week-01](https://github.com/dhruvmehtaaa/ZOO-Project/wiki/Weekly-Report-%E2%80%90-Week-01)
