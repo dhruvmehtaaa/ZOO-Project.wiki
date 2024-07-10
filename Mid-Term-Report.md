@@ -53,7 +53,7 @@ Unit Tests have been written for the following:
 3. Service JSON
 4. Internal Service
 5. Service Callback/Service
-6. Server Internal
+6. Internal Server
 7. Response Print/Request Parser
 8. Meta SQL
 
