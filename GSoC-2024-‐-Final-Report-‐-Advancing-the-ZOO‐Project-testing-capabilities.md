@@ -42,7 +42,7 @@ For example, unit tests could be designed to validate:
 * Code Coverage Analysis: Utilize code coverage analysis tools to identify untested portions of the codebase, helping to prioritize testing efforts.
 
 
-# What have I learned
+# What I have learned
 
 Throughout the Google Summer of Code 2024, I have learned extensively about the ZOO-Project and gained valuable experience in developing and implementing unit tests, which significantly contributed to improving the overall code quality and reliability of the project.
 
